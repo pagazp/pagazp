@@ -1,30 +1,45 @@
 # PAGAZP
 
-Independent **offensive security** — manual penetration testing and vulnerability research for web applications, SaaS platforms, and APIs.
+Independent security researcher and penetration tester specializing in web applications, APIs, identity systems, and modern SaaS platforms.
+
+I build security tooling, perform manual security assessments, and publish selected research and write-ups.
 
 | | |
 |---|---|
-| **Website** | [pagazp.com](https://pagazp.com) |
-| **Engagements** | [research@pagazp.com](mailto:research@pagazp.com) |
-| **Security** | [security@pagazp.com](mailto:security@pagazp.com) |
-| **PGP** | [pagazp.com/pgp-key.asc](https://pagazp.com/pgp-key.asc) |
-| **Disclosure** | [pagazp.com/disclosure](https://pagazp.com/disclosure) |
+| Website | https://pagazp.com |
+| Research | research@pagazp.com |
+| Security | security@pagazp.com |
+| PGP | https://pagazp.com/pgp-key.asc |
+| Disclosure | https://pagazp.com/disclosure |
 
 ---
 
-### Focus
-- Web application & API penetration testing
-- Multi-tenant SaaS / auth / access-control issues
-- Verified PoCs, executive + technical reporting, retest within 90 days
+## Areas of focus
 
-### Public material
-- [Sample report (redacted)](https://pagazp.com/sample-report)
-- [Findings library](https://pagazp.com/findings)
-- [Research writeups](https://pagazp.com/research)
+- Web application security
+- API security
+- Authentication & authorization
+- Multi-tenant SaaS
+- Cloud & identity platforms
+- Vulnerability research
 
-### How engagements run
-Solo practice. Same person scopes, tests, and writes the report — no scanner-as-a-service, no junior handoff.
+## Open source
+
+Selected repositories include:
+
+- Security assessment tooling
+- Burp Suite utilities
+- Keycloak administration & assessment tools
+- Research proof-of-concepts
+- Detection & reconnaissance utilities
+
+## Engagements
+
+Every engagement is performed personally—from scoping and testing through reporting and validation.
+
+No outsourced testing.
+No junior handoff.
 
 ---
 
-X · [@pazbobrov](https://x.com/pazbobrov)
+X — @pazbobrov
